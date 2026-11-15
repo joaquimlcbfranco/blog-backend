@@ -1,6 +1,4 @@
-CREATE SCHEMA blog;
-
-CREATE TABLE posts (
+CREATE TABLE IF NOT EXISTS posts (
     id UUID NOT NULL,
     title VARCHAR(250) NOT NULL,
     description VARCHAR(250),
