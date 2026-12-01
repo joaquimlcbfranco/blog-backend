@@ -1,10 +1,10 @@
 package com.joaquimlcbfranco.blog_backend.posts.adapter.out;
 
 import jakarta.persistence.*;
-import java.time.LocalDateTime;
-import java.util.UUID;
 import lombok.Getter;
 import lombok.Setter;
+
+import java.time.LocalDateTime;
 
 @Entity
 @Table(name = "posts", schema = "blog")
@@ -12,8 +12,8 @@ import lombok.Setter;
 @Setter
 public class PostBE {
     @Id
-    @GeneratedValue(strategy = GenerationType.UUID)
-    private UUID id;
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
+    private Long id;
 
     @Column(nullable = false)
     private String title;

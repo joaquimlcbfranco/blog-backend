@@ -5,12 +5,10 @@ import com.example.blog.api.model.PostResponse;
 import com.joaquimlcbfranco.blog_backend.posts.domain.Post;
 import org.springframework.stereotype.Component;
 
-import java.util.UUID;
-
 @Component
 public class PostApiMapper {
 
-    public Post fromRequest(UUID id, PostRequest request) {
+    public Post fromRequest(Long id, PostRequest request) {
         return new Post(id, request.getTitle(), request.getDescription(), null, null);
     }
 
