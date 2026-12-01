@@ -1,10 +1,9 @@
 package com.joaquimlcbfranco.blog_backend.posts.adapter.out;
 
 import jakarta.persistence.*;
+import java.time.LocalDateTime;
 import lombok.Getter;
 import lombok.Setter;
-
-import java.time.LocalDateTime;
 
 @Entity
 @Table(name = "posts", schema = "blog")

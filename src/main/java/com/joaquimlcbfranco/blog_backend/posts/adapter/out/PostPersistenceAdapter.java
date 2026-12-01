@@ -2,9 +2,8 @@ package com.joaquimlcbfranco.blog_backend.posts.adapter.out;
 
 import com.joaquimlcbfranco.blog_backend.posts.domain.Post;
 import com.joaquimlcbfranco.blog_backend.posts.port.PostRepository;
-import org.springframework.stereotype.Repository;
-
 import java.util.List;
+import org.springframework.stereotype.Repository;
 
 @Repository
 public class PostPersistenceAdapter implements PostRepository {
